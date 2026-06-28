@@ -1,0 +1,18 @@
+# MATLAB
+*.asv
+*.mex*
+slprj/
+octave-workspace
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*~
+
+# Raw / intermediate data is NOT committed (multi-GB captures live elsewhere).
+# Only a small curated sample under data/sample/ is tracked (force-added).
+*.mat
+!data/sample/*.mat
+
+# Stray exports
+*.fig
